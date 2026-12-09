@@ -33,6 +33,7 @@ Legalize turns official legislation into version-controlled, machine-readable da
 | 🇨🇴 Colombia | [legalize-co](https://github.com/renzorico/legalize-co) | ~4k | [SUIN-Juriscol](https://www.suin-juriscol.gov.co/) | 🚧 WIP |
 | 🇨🇭 Switzerland | [legalize-ch](https://github.com/legalize-dev/legalize-ch) | 5,789 | [Fedlex](https://www.fedlex.admin.ch/) | ✅ Live |
 | 🇩🇪 Germany | [legalize-de](https://github.com/legalize-dev/legalize-de) | 5,729 | [GII](https://www.gesetze-im-internet.de/) | ✅ Live |
+| 🇲🇰 North Macedonia | [legalize-mk](https://github.com/legalize-dev/legalize-mk) | 5,544 | [LDBIS](https://ldbis.pravda.gov.mk/Prebaruvanje.aspx) | ✅ Live |
 | 🇮🇪 Ireland | [legalize-ie](https://github.com/legalize-dev/legalize-ie) | 4,021 | [ISB](https://www.irishstatutebook.ie/) | ✅ Live |
 | 🇫🇮 Finland | [legalize-fi](https://github.com/legalize-dev/legalize-fi) | 4,007 | [Finlex](https://www.finlex.fi/) | ✅ Live |
 | 🇬🇧 United Kingdom | [legalize-uk](https://github.com/legalize-dev/legalize-uk) | 3,970 | [legislation.gov.uk](https://www.legislation.gov.uk/) | ✅ Live |
@@ -44,7 +45,6 @@ Legalize turns official legislation into version-controlled, machine-readable da
 | 🇫🇷 France | [legalize-fr](https://github.com/legalize-dev/legalize-fr) | 83 codes | [Légifrance](https://www.legifrance.gouv.fr/) | ✅ Live |
 | 🇰🇷 South Korea | [legalize-kr](https://github.com/9bow/legalize-kr) | 5,575 | [law.go.kr](https://open.law.go.kr) | ✅ Community |
 | 🇺🇦 Ukraine | [legalize-ua](https://github.com/legalize-dev/legalize-ua) | — | [Rada](https://zakon.rada.gov.ua/) | 🚧 Pipeline ready |
-| 🇲🇰 North Macedonia | [legalize-mk](https://github.com/legalize-dev/legalize-mk) | — | [LDBIS](https://ldbis.pravda.gov.mk/Prebaruvanje.aspx) | ✅ Live |
 | 🇧🇷 Brazil | — | — | [LeXML](https://www.lexml.gov.br/) | 🔜 Help wanted |
 
 **Want to add your country?** See the [step-by-step guide](https://github.com/legalize-dev/legalize-pipeline/tree/main/adding-a-country).
@@ -111,12 +111,12 @@ Details and setup for each client: **[legalize-dev/mcp](https://github.com/legal
 | **[legalize-cl](https://github.com/legalize-dev/legalize-cl)** | Chilean laws (6,401 norms). |
 | **[legalize-ch](https://github.com/legalize-dev/legalize-ch)** | Swiss federal laws (5,789 norms). |
 | **[legalize-de](https://github.com/legalize-dev/legalize-de)** | German laws (5,729 laws). |
+| **[legalize-mk](https://github.com/legalize-dev/legalize-mk)** | Macedonian laws (5,544 laws). |
 | **[legalize-ie](https://github.com/legalize-dev/legalize-ie)** | Irish laws (4,021 acts). |
 | **[legalize-fi](https://github.com/legalize-dev/legalize-fi)** | Finnish laws (4,007 norms). |
 | **[legalize-uk](https://github.com/legalize-dev/legalize-uk)** | UK legislation (3,970 acts). |
 | **[legalize-ad](https://github.com/legalize-dev/legalize-ad)** | Andorran laws (3,545 norms). |
 | **[legalize-li](https://github.com/legalize-dev/legalize-li)** | Liechtenstein laws (3,504 norms). |
-| **[legalize-mk](https://github.com/legalize-dev/legalize-mk)** | Macedonian legislation from LDBIS. |
 | **[legalize-ee](https://github.com/legalize-dev/legalize-ee)** | Estonian laws (1,597 norms). |
 | **[legalize-no](https://github.com/legalize-dev/legalize-no)** | Norwegian laws (779 norms). |
 | **[legalize-sk](https://github.com/legalize-dev/legalize-sk)** | Slovak laws (300 norms). |
