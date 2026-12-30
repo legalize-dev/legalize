@@ -423,6 +423,18 @@ Norm-Id: LAW-ID
 
 Types: `[bootstrap]`, `[reform]`, `[new]`, `[repeal]`, `[correction]`, `[fix-pipeline]`
 
+Two more trailers are optional, for a source that dates the entry into force of each
+change:
+
+- `Effective-Date: YYYY-MM-DD` — the day the change this commit records takes effect. One
+  act that takes effect in stages is one commit per stage, with the same `Source-Id` and
+  `Source-Date`.
+- `Commencement: pending` — the change is published and its wording is **not** in this
+  commit, which leaves the file as it was. When it takes effect, a second commit with the
+  same `Source-Id`, `Source-Date` and `Effective-Date`, and without this trailer, brings the
+  wording in. A consumer MUST NOT read the text of a pending commit as the amended law, and
+  MUST count the two commits as one change.
+
 ### History
 
 **A repo's git history is the corpus's version history.** Each law's file carries one
@@ -506,7 +518,7 @@ authoritative.**
 - `Source-Date` is the date the **source** attaches to the change the commit records:
   the date that act was published officially. It is not the date the commit was created,
   and it is not the date the text enters into force — that is a property of the norm and
-  belongs in the frontmatter if a country tracks it.
+  belongs in the frontmatter, or in the `Effective-Date` trailer, if a country tracks it.
 - A commit's author date MUST be its `Source-Date`. Where git cannot represent that date
   it is clamped to `1970-01-02`, and `Source-Date` remains the authority. Norms older
   than the Unix epoch are ordinary in every corpus here, so a consumer that reads git
@@ -589,7 +601,7 @@ holding. Until then the `early-stage` notice in each country repo is the honest 
   omitted, but only as a recorded gap (`source_version_gaps`); an amending act whose
   effect cannot be dated is listed (`undated_amendments`) rather than committed at a
   guessed date; and `coverage.json` measures what the repo holds against the source's
-  index. §History excepts the versions a law lists as gaps, §Dates says an undatable
+  index. Names the optional `Effective-Date` and `Commencement` trailers. §History excepts the versions a law lists as gaps, §Dates says an undatable
   amendment is not a commit, and `last_amendment` names the most recent *dated* one. Every
   v0.4 repo still conforms; the fields adopt the shape `legalize-eu` already publishes.
 - **v0.4** — What v0.3 left unsaid, and what it said that the corpora do not bear out. Adds
